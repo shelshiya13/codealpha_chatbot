@@ -1,0 +1,173 @@
+{
+"intents":[
+
+{
+"tag":"greeting",
+"patterns":[
+"hello",
+"hi",
+"hey",
+"good morning",
+"good evening",
+"how are you",
+"hola",
+"welcome"
+],
+"responses":[
+"Hello! Welcome to ABC Store. How can I help you?",
+"Hi! How may I assist you today?"
+]
+},
+
+{
+"tag":"products",
+"patterns":[
+"show products",
+"available items",
+"what products do you have",
+"catalog",
+"items list",
+"product details"
+],
+"responses":[
+"We provide Electronics, Fashion, Home Appliances, Books and Accessories."
+]
+},
+
+{
+"tag":"mobile",
+"patterns":[
+"smartphones",
+"mobile phones",
+"android phones",
+"latest mobiles",
+"best phone"
+],
+"responses":[
+"We offer Samsung, Vivo, Oppo, Redmi and iPhone models."
+]
+},
+
+{
+"tag":"price",
+"patterns":[
+"price",
+"cost",
+"how much",
+"offer price",
+"discount"
+],
+"responses":[
+"Current offers are available with discounts up to 30%."
+]
+},
+
+{
+"tag":"payment",
+"patterns":[
+"payment methods",
+"upi payment",
+"credit card",
+"debit card",
+"cash on delivery",
+"wallet payment"
+],
+"responses":[
+"We accept UPI, Credit Card, Debit Card, Net Banking and Cash on Delivery."
+]
+},
+
+{
+"tag":"shipping",
+"patterns":[
+"shipping",
+"delivery",
+"how many days",
+"dispatch time",
+"courier"
+],
+"responses":[
+"Orders are delivered within 3-7 business days."
+]
+},
+
+{
+"tag":"tracking",
+"patterns":[
+"track order",
+"order status",
+"where is my order",
+"tracking details"
+],
+"responses":[
+"You can track your order from the Orders section."
+]
+},
+
+{
+"tag":"return",
+"patterns":[
+"return item",
+"refund",
+"exchange",
+"cancel order"
+],
+"responses":[
+"We provide a 7-day return and refund policy."
+]
+},
+
+{
+"tag":"customer_support",
+"patterns":[
+"contact support",
+"customer care",
+"help desk",
+"complaint"
+],
+"responses":[
+"Customer support is available 24×7."
+]
+},
+
+{
+"tag":"business_hours",
+"patterns":[
+"working hours",
+"timings",
+"office time",
+"opening time"
+],
+"responses":[
+"We are available from 9 AM to 9 PM."
+]
+},
+
+{
+"tag":"thanks",
+"patterns":[
+"thank you",
+"thanks",
+"great",
+"good service"
+],
+"responses":[
+"You're welcome! Happy shopping."
+]
+},
+
+{
+"tag":"goodbye",
+"patterns":[
+"bye",
+"see you",
+"good night",
+"exit"
+],
+"responses":[
+"Thank you for visiting ABC Store."
+]
+}
+
+]
+}
